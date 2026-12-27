@@ -12,6 +12,8 @@ main:
     url: /cv/
   - title: "Publications"
     url: /publications/
+  - title: "Private"
+    url: /privates/
 
  # - title: "Talks"
  #   url: /talks/    
