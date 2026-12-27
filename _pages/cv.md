@@ -11,8 +11,8 @@ redirect_from:
 
 Education
 ======
-* M.S. Sogang University, 2027.
-* B.S. Soonchunhyang University, 2018.
+* M.S. Computer Science & Engineering, Sogang University, 2027.
+* B.S. Computer Software Engineering, Soonchunhyang University, 2018.
 
 Work experience
 ======
