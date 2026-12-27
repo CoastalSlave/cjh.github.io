@@ -13,4 +13,18 @@
   document.addEventListener("cut", function(e) {
     e.preventDefault();
   });
+
+  document.addEventListener("contextmenu", function(e) {
+  e.preventDefault();
+  });
+  
 </script>
+
+<script>
+  ["copy", "cut"].forEach(function(event) {
+    document.addEventListener(event, function(e) {
+      if (!e.target.closest("input, textarea, [contenteditable]")) {
+        e.preventDefault();
+      }
+    });
+  });</script>
