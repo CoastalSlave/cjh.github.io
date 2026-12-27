@@ -26,7 +26,7 @@ author:
   avatar           : "pic_me.png"
   name             : "JINHO CHO"
   pronouns         : # example: "she/her"  
-  bio              : "I major in Computer Engineering and Communication Network."
+  bio              : "I major in Computer Science & Engineering and Communication Network."
   location         : "Pohang, Korea"
   employer         : "ROK Navy"
   Scholar          : "Sogang University"
@@ -58,7 +58,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  #bluesky          : "bsky.app" # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
